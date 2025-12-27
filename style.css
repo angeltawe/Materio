@@ -1,0 +1,95 @@
+*{margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    }
+    body {
+        
+        background-color: #e0e0e0;
+        color: #333;
+        overflow-x: hidden;
+    }
+    .navbar{
+        background-color: #111;
+        display: flex;
+        color: white;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 50px;
+        height: 70px;
+        position: relative;
+        z-index: 10;
+    }
+    .logo img{
+        height: 40px;
+        font-weight: bold;
+    }
+    .nav-Links a{
+        color: #ccc;
+        text-decoration: none;
+        margin: 0 15px;
+        font-size: 0.9rem;
+        transition: color 0.3s;
+    }
+    .nav-Links a:hover{
+        color: white;
+    }
+    .nav-icons{
+        display: flex;
+        gap: 20px;
+        font-size: 1.1rem;
+        cursor: pointer;
+    }
+    .hero-section{
+        position: relative;
+        height: calc(100vh - 70px);
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        flex: 1;
+        overflow: hidden;
+        padding: 80px 40px;
+    }
+    .hero-overlay-graphic{
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 80%;
+        opacity: o.15%;
+        z-index: 1;
+    }
+    .hero-overlay-graphic img{
+        width: 60%;
+        max-height: 700px;
+    }
+    .hero-content{
+        position: relative;
+        z-index: 1;
+    }
+    .hero-content h1{
+        font-size: 3.5rem;
+        font-weight: 700;
+        color: #444;
+        line-height: 1.2;
+        margin-top: 45px;
+    }
+    .highlight {
+        color: #f27c22;
+    }
+    .shop-btn {
+        background-color: #f27c22;
+        color: white;
+        padding: 12px 30px;
+        text-decoration: none;
+        border-radius: 50px;
+        font-weight: 600;
+        align-items: center;
+        display: inline-flex;
+        gap: 10px;
+        transition: background 0.3s, transform 0.2s;
+    }
+    .shop-btn:hover{
+        background-color: #e06b12;
+        transform: translateY(-2px);
+    }
